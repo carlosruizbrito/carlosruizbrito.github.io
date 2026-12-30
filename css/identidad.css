@@ -127,3 +127,18 @@ header.top .col::before,.topbar::before{inset:0 16px}.brand{font-size:.9375rem}.
 @media (prefers-reduced-transparency:reduce){header.top .col::before,.topbar::before,.hero:not(.phead) .facts li,.btn-line,.cta-ghost{background:#1d1450;-webkit-backdrop-filter:none;backdrop-filter:none}}
 @media print{.phead,.hero:not(.phead),.foot{background:none;color:#000}.phead h1,.phead .lead,.phead b,.pill,.facts{color:#000!important}}
 header.top .menu{gap:0}header.top .menu a{line-height:24px;min-height:0}
+
+/* Lo que construyo: segunda fila de tres */
+.builds{gap:24px}.builds.b3{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:24px}.ops{margin-top:24px}
+.b3 .stage{min-height:264px;height:264px;padding:48px 24px 0;overflow:hidden;align-items:flex-start}
+.b3 .txt{padding:24px;flex:1;display:flex;flex-direction:column;align-items:flex-start}.b3 .txt p{margin-bottom:0}
+.mini{width:240px;height:auto;border-radius:12px 12px 0 0;display:block}
+.build .vermas{margin-top:auto;padding-top:16px;color:var(--accent);font-weight:600;text-decoration:none}.build .vermas:hover{text-decoration:underline}
+.hub{width:100%;max-width:320px;color:#ecebf6;font-size:12px;line-height:16px;text-align:center}
+.hub .ais{display:flex;gap:8px}.hub .ais span{flex:1;padding:8px 0;border-radius:8px;background:#221a48;border:1px solid #3a3270;font-weight:600}
+.hub .ln{height:32px;margin:0 16.6%;border:1px dashed #7fd8cf;border-width:0 1px 1px;position:relative}.hub .ln::after{content:"";position:absolute;left:50%;top:0;height:48px;border-left:1px dashed #7fd8cf}
+.hub .core{position:relative;margin-top:16px;padding:16px;border-radius:12px;background:linear-gradient(120deg,#6A0DAD,#0077B5)}.hub .core b{font-size:14px}
+.hub .fl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.hub .fl span{padding:4px;border-radius:6px;background:rgba(20,10,46,.5)}
+@media (max-width:1000px){.builds.b3{grid-template-columns:1fr}}
+@media (max-width:700px){.desk{grid-template-columns:1fr}.desk .side{display:none}.stage{padding-top:48px}}
+.build .val{margin-top:8px;font-size:1.125rem;line-height:28px;font-weight:600;letter-spacing:-.01em;color:var(--accent);text-wrap:pretty}.build .val+p{color:var(--muted)}
