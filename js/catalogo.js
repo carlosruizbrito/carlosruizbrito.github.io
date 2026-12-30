@@ -1,7 +1,7 @@
 /* © Carlos Alberto Ruiz Brito · Delivery con Charly Brito · carlosruizbrito.com · 05/10/2026 · actualizado 18/10/2026 */
 (function(){
   var b=document.getElementById('lang');
-  function set(l){document.documentElement.lang=l;b.textContent=l==='es'?'EN':'ES';b.setAttribute('aria-label',l==='es'?'EN · View in English':'ES · Ver en español');b.setAttribute('lang',l==='es'?'en':'es');try{localStorage.setItem('crb-lang',l)}catch(e){}pintar()}
+  function set(l){document.documentElement.lang=l;document.title=(l==='es'?'Recursos gratuitos':'Free resources')+' · Delivery con Charly Brito';b.textContent=l==='es'?'EN':'ES';b.setAttribute('aria-label',l==='es'?'EN · View in English':'ES · Ver en español');b.setAttribute('lang',l==='es'?'en':'es');try{localStorage.setItem('crb-lang',l)}catch(e){}pintar()}
   var actual='todos', MIN_FILTROS=6;
   var F=document.getElementById('filtros'),C=document.getElementById('catalogo'),N=document.getElementById('conteo'),P=document.getElementById('prox'),PL=document.getElementById('proxList');
   var todos=(window.RECURSOS||[]).slice().sort(window.ordenRecursos);
@@ -25,5 +25,6 @@
   F.addEventListener('click',function(e){var t=e.target.closest('.chip');if(!t)return;actual=t.getAttribute('data-t');pintar()});
   b.addEventListener('click',function(){set(document.documentElement.lang==='es'?'en':'es')});
   var s=null;try{s=localStorage.getItem('crb-lang')}catch(e){}
+  var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}if(q==='en'||q==='es')s=q;
   if(s==='en'||s==='es')set(s);else pintar();
 })();

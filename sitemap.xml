@@ -2,11 +2,11 @@
 <!-- © Carlos Alberto Ruiz Brito · Delivery con Charly Brito · carlosruizbrito.com · 05/10/2026 · actualizado 30/12/2026 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://carlosruizbrito.com/</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://carlosruizbrito.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://carlosruizbrito.com/en/"/></url>
-  <url><loc>https://carlosruizbrito.com/en/</loc><lastmod>2026-12-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://carlosruizbrito.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://carlosruizbrito.com/en/"/></url>
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosruizbrito.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosruizbrito.com/"/></url>
+  <url><loc>https://carlosruizbrito.com/es/</loc><lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://carlosruizbrito.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://carlosruizbrito.com/"/></url>
   <url><loc>https://carlosruizbrito.com/recursos/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://carlosruizbrito.com/recursos/tablero-ejecutivo.html</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>

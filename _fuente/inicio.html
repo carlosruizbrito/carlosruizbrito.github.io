@@ -12,12 +12,12 @@
 <link rel="canonical" href="{CANON}">
 <link rel="alternate" hreflang="es" href="{URL_ES}">
 <link rel="alternate" hreflang="en" href="{URL_EN}">
-<link rel="alternate" hreflang="x-default" href="{URL_ES}">
+<link rel="alternate" hreflang="x-default" href="{URL_EN}">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="{CANON}">
 <meta property="og:title" content="{TITLE}">
 <meta property="og:description" content="{DESC}">
-<meta property="og:image" content="https://carlosruizbrito.com/recursos/og-image.png">
+<meta property="og:image" content="https://carlosruizbrito.com/recursos/{OG}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
 <meta name="twitter:card" content="summary_large_image">
@@ -65,7 +65,7 @@ a{color:var(--accent);text-underline-offset:3px}
 .menu a{color:#fff;text-decoration:none;padding:12px 14px;border-radius:10px;font-weight:500}
 .menu a:hover{background:rgba(255,255,255,.08)}
 .cvlink{color:var(--ink);background:#fff;text-decoration:none;font-weight:600;font-size:.9rem;padding:8px 16px;border-radius:999px;white-space:nowrap}
-@media (max-width:860px){.top nav[aria-label="Principal"]{display:none}.top .col{gap:10px}.lang{margin-left:auto}.burger{display:inline-flex}.cvlink{display:none}}
+@media (max-width:860px){.top nav:not(.menu){display:none}.top .col{gap:10px}.lang{margin-left:auto}.burger{display:inline-flex}.cvlink{display:none}}
 
 /* Portada */
 .hero{background:var(--ink);color:#fff;position:relative;overflow:hidden;padding:88px 0 96px}
@@ -383,15 +383,15 @@ h3.sub{margin:64px 0 28px;font-size:1.3rem;letter-spacing:-.02em}
         <span class="tag"><span class="es">maqueta</span><span class="en">mockup</span></span>
         <div class="phone">
           <div class="bar"><span>9:41</span><span>Enfoque</span></div>
-          <div class="ttl">Hoy</div>
-          <div class="card"><b>Bloque de concentración</b><div class="m">10:00 – 11:00 · No molestar</div><span class="go">Iniciar bloque</span></div>
+          <div class="ttl"><span class="es">Hoy</span><span class="en">Today</span></div>
+          <div class="card"><b><span class="es">Bloque de concentración</span><span class="en">Focus block</span></b><div class="m"><span class="es">10:00 – 11:00 · No molestar</span><span class="en">10:00 – 11:00 · Do Not Disturb</span></div><span class="go"><span class="es">Iniciar bloque</span><span class="en">Start block</span></span></div>
           <div class="card">
-            <div class="row"><i class="ok"></i>Preparar reporte semanal</div>
-            <div class="row"><i></i>Revisar riesgos del programa</div>
-            <div class="row"><i></i>Plan de prueba de DR</div>
+            <div class="row"><i class="ok"></i><span class="es">Preparar reporte semanal</span><span class="en">Prepare weekly report</span></div>
+            <div class="row"><i></i><span class="es">Revisar riesgos del programa</span><span class="en">Review program risks</span></div>
+            <div class="row"><i></i><span class="es">Plan de prueba de DR</span><span class="en">DR test plan</span></div>
           </div>
-          <div class="card"><b>Agenda</b><div class="m">11:30 · Revisión semanal de riesgos</div><div class="m">16:00 · Comité con dirección</div></div>
-          <div class="tabs"><b>Hoy</b><span>Agenda</span><span>Correos</span><span>Buzón</span></div>
+          <div class="card"><b><span class="es">Agenda</span><span class="en">Calendar</span></b><div class="m"><span class="es">11:30 · Revisión semanal de riesgos</span><span class="en">11:30 · Weekly risk review</span></div><div class="m"><span class="es">16:00 · Comité con dirección</span><span class="en">16:00 · Leadership committee</span></div></div>
+          <div class="tabs"><b><span class="es">Hoy</span><span class="en">Today</span></b><span><span class="es">Agenda</span><span class="en">Calendar</span></span><span><span class="es">Correos</span><span class="en">Email</span></span><span><span class="es">Buzón</span><span class="en">Inbox</span></span></div>
         </div>
       </div>
       <div class="txt">
@@ -408,19 +408,19 @@ h3.sub{margin:64px 0 28px;font-size:1.3rem;letter-spacing:-.02em}
       <div class="stage" aria-hidden="true">
         <span class="tag"><span class="es">maqueta</span><span class="en">mockup</span></span>
         <div class="desk">
-          <div class="side"><b>PYGP</b><span class="on">Dashboard</span><span>Riesgos</span><span>Incidencias</span><span>Escalamientos</span><span>Gastos de viaje</span><span>Certificaciones</span></div>
+          <div class="side"><b>PYGP</b><span class="on">Dashboard</span><span><span class="es">Riesgos</span><span class="en">Risks</span></span><span><span class="es">Incidencias</span><span class="en">Incidents</span></span><span><span class="es">Escalamientos</span><span class="en">Escalations</span></span><span><span class="es">Gastos de viaje</span><span class="en">Travel expenses</span></span><span><span class="es">Certificaciones</span><span class="en">Certifications</span></span></div>
           <div class="main">
-            <div class="t">Dashboard ejecutivo · Demo</div>
+            <div class="t"><span class="es">Dashboard ejecutivo · Demo</span><span class="en">Executive dashboard · Demo</span></div>
             <div class="kpis">
-              <div class="kpi"><small>Riesgos abiertos</small><b>7</b></div>
-              <div class="kpi w"><small>Escalamientos</small><b>2</b></div>
-              <div class="kpi"><small>Desviación</small><b>3.1%</b></div>
+              <div class="kpi"><small><span class="es">Riesgos abiertos</span><span class="en">Open risks</span></small><b>7</b></div>
+              <div class="kpi w"><small><span class="es">Escalamientos</span><span class="en">Escalations</span></small><b>2</b></div>
+              <div class="kpi"><small><span class="es">Desviación</span><span class="en">Deviation</span></small><b>3.1%</b></div>
             </div>
             <table>
-              <tr><th>Riesgo</th><th>Dueño</th><th>Estado</th></tr>
-              <tr><td>Ventana de cambio</td><td>Infra</td><td><span class="dot" style="background:#7fd8cf"></span>En control</td></tr>
-              <tr><td>Proveedor sin fecha</td><td>PMO</td><td><span class="dot" style="background:#6A0DAD"></span>Seguimiento</td></tr>
-              <tr><td>Licencias</td><td>Compras</td><td><span class="dot" style="background:#7fd8cf"></span>En control</td></tr>
+              <tr><th><span class="es">Riesgo</span><span class="en">Risk</span></th><th><span class="es">Dueño</span><span class="en">Owner</span></th><th><span class="es">Estado</span><span class="en">Status</span></th></tr>
+              <tr><td><span class="es">Ventana de cambio</span><span class="en">Change window</span></td><td>Infra</td><td><span class="dot" style="background:#7fd8cf"></span><span class="es">En control</span><span class="en">Under control</span></td></tr>
+              <tr><td><span class="es">Proveedor sin fecha</span><span class="en">Vendor without a date</span></td><td>PMO</td><td><span class="dot" style="background:#6A0DAD"></span><span class="es">Seguimiento</span><span class="en">Follow-up</span></td></tr>
+              <tr><td><span class="es">Licencias</span><span class="en">Licenses</span></td><td><span class="es">Compras</span><span class="en">Procurement</span></td><td><span class="dot" style="background:#7fd8cf"></span><span class="es">En control</span><span class="en">Under control</span></td></tr>
             </table>
           </div>
         </div>

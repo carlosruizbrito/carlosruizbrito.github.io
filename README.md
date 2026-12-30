@@ -8,18 +8,19 @@ Sitio personal de **Carlos Alberto Ruiz Brito**, Senior Delivery Manager: Delive
 
 ```
 /
-├── index.html            Inicio en español (generado desde _fuente/inicio.html)
-├── en/index.html         Inicio en inglés (generado desde la misma fuente)
+├── index.html            Inicio en inglés, idioma principal (generado desde _fuente/inicio.html)
+├── es/index.html         Inicio en español (generado desde la misma fuente)
+├── en/index.html         Redirige a / para no romper enlaces compartidos
 ├── _fuente/              Fuente del inicio y generador (Jekyll no la publica)
 │   ├── inicio.html       Plantilla bilingüe con clases .es / .en
-│   └── build.py          python3 _fuente/build.py ""  → genera index.html y en/index.html
+│   └── build.py          python3 _fuente/build.py ""  → genera index.html y es/index.html
 ├── cv.html               CV web bilingüe con descargas PDF (noindex)
 ├── 404.html              Página de error con accesos a Inicio, Recursos y CV
 ├── css/sitio.css         Estilos de las páginas internas (mismo diseño editorial del inicio)
 ├── css/identidad.css     Identidad visual (30/12/2026): se carga al final en todas las páginas
 ├── img/                  Fondos de portada: plano-inicio.jpg y plano-interior.jpg
 ├── js/
-│   ├── idioma.js         Recuerda el idioma entre páginas y lleva a /en/ desde páginas en inglés
+│   ├── idioma.js         Recuerda el idioma entre páginas y lleva a /es/ desde páginas en español
 │   ├── nav.js            Menú móvil
 │   ├── cv.js · catalogo.js · tablero.js
 ├── recursos/
@@ -35,7 +36,7 @@ Sitio personal de **Carlos Alberto Ruiz Brito**, Senior Delivery Manager: Delive
 └── CNAME                 Dominio personalizado (carlosruizbrito.com)
 ```
 
-Para cambiar textos del inicio: editar `_fuente/inicio.html` (cada texto con su versión `.es` y `.en`) y correr `python3 _fuente/build.py ""`. No editar `index.html` ni `en/index.html` a mano.
+Para cambiar textos del inicio: editar `_fuente/inicio.html` (cada texto con su versión `.es` y `.en`) y correr `python3 _fuente/build.py ""`. No editar `index.html` ni `es/index.html` a mano. Las páginas internas abren en inglés; con `?lang=es` abren en español.
 
 Las rutas públicas (`recursos/…`, CV en PDF, `tablero-ejecutivo.html`) están enlazadas desde LinkedIn y documentos compartidos. **No se renombran ni se mueven.**
 

@@ -15,9 +15,9 @@ header.top .col::before{inset:0 24px}
 .brand{display:inline-flex;align-items:center;gap:0;font-size:1rem}
 .brand::before{content:"";width:40px;height:40px;margin-right:12px;border-radius:9px;flex:none;background:url(../apple-touch-icon.png) center/cover no-repeat}
 .brand span{color:inherit;margin-left:.28em}
-header.top nav[aria-label="Principal"],.navlinks{gap:0}
-header.top nav[aria-label="Principal"] a,.navlinks a{font-size:1rem;padding:12px;border-radius:12px;color:#e6e1f7}
-header.top nav[aria-label="Principal"] a:hover,.navlinks a:hover{background:rgba(255,255,255,.08);color:#fff}
+header.top nav:not(.menu),.navlinks{gap:0}
+header.top nav:not(.menu) a,.navlinks a{font-size:1rem;padding:12px;border-radius:12px;color:#e6e1f7}
+header.top nav:not(.menu) a:hover,.navlinks a:hover{background:rgba(255,255,255,.08);color:#fff}
 .navlinks a[aria-current]{background:rgba(255,255,255,.16);box-shadow:none;font-weight:500}
 .lang{display:inline-flex;align-items:center;justify-content:center;height:48px;min-width:48px;padding:0 12px;border:0;border-radius:12px;font-size:.875rem}
 .lang:hover{background:rgba(255,255,255,.08)}
@@ -28,7 +28,7 @@ header.top .menu,.menu{top:80px;left:24px;right:24px;border-radius:24px;padding:
 @media (max-width:860px){.cvlink,.nav-actions .navcv{display:none}}
 
 /* Portada */
-.hero:not(.phead){padding:168px 0 96px;background:linear-gradient(90deg,#140a2e 0%,#140a2e 14%,rgba(20,10,46,0) 58%),linear-gradient(180deg,rgba(20,10,46,0) 440px,#140a2e 700px),url(../img/plano-inicio.jpg) right 24px/max(1200px,90vw) auto no-repeat,#140a2e}
+.hero:not(.phead){padding:168px 0 96px;background:linear-gradient(90deg,#140a2e 0%,#140a2e 14%,rgba(20,10,46,0) 58%),linear-gradient(180deg,rgba(20,10,46,0) 440px,#140a2e 700px),var(--plano) right 24px/max(1200px,90vw) auto no-repeat,#140a2e}
 .hero::before,.phead::before{display:none}
 .hero:not(.phead) .copy{max-width:600px}
 .hero:not(.phead) h1{font-size:clamp(2.44rem,4.4vw,3.81rem);line-height:1.05;letter-spacing:-.03em}
@@ -39,6 +39,8 @@ header.top .menu,.menu{top:80px;left:24px;right:24px;border-radius:24px;padding:
 .hero:not(.phead) .facts{width:min(1072px,calc(100vw - 48px));display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 .hero:not(.phead) .facts li{padding:24px;border-radius:24px;background:rgba(24,14,60,.66);-webkit-backdrop-filter:blur(24px) saturate(140%);backdrop-filter:blur(24px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.24),inset 0 0 0 1px rgba(255,255,255,.08),0 16px 32px rgba(0,0,0,.24);font-size:1rem;line-height:24px}
 .hero:not(.phead) .facts b{display:block;font-size:1.5625rem;line-height:40px;font-weight:800;letter-spacing:-.02em}
+
+html[lang="en"]{--plano:url(../img/plano-inicio-en.jpg)}html[lang="es"]{--plano:url(../img/plano-inicio.jpg)}
 
 /* Encabezado de páginas internas */
 .phead{background:linear-gradient(90deg,rgba(20,10,46,.72) 0%,rgba(20,10,46,.2) 70%),url(../img/plano-interior.jpg) center/cover no-repeat,#140a2e;overflow-x:clip;overflow-y:visible;padding-top:24px}
@@ -108,7 +110,7 @@ footer .wrap{padding-block:32px;font-size:1rem}footer .legal{font-size:.875rem;l
 .stamp{font-size:.875rem;color:#d9d3ec}
 
 @media (max-width:1100px){.hero:not(.phead){background:linear-gradient(90deg,rgba(20,10,46,.72) 0%,rgba(20,10,46,.2) 70%),url(../img/plano-interior.jpg) center/cover no-repeat,#140a2e}}
-@media (max-width:1000px){.hero:not(.phead) .facts{grid-template-columns:repeat(2,minmax(0,1fr))}header.top nav[aria-label="Principal"] a,.navlinks a{padding:12px 8px}}
+@media (max-width:1000px){.hero:not(.phead) .facts{grid-template-columns:repeat(2,minmax(0,1fr))}header.top nav:not(.menu) a,.navlinks a{padding:12px 8px}}
 @media (max-width:700px){
 header.top{top:16px}.phead{padding-top:16px}.topbar{height:64px;padding-inline:24px 24px}header.top .col{height:64px;padding-inline:24px 24px;gap:4px}
 header.top .col::before,.topbar::before{inset:0 16px}.brand{font-size:.9375rem}.brand::before{width:32px;height:32px;margin-right:8px;border-radius:8px}
