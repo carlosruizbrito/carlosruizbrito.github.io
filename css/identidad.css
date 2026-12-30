@@ -1,0 +1,127 @@
+/* © Carlos Alberto Ruiz Brito · Delivery con Charly Brito · carlosruizbrito.com · 30/12/2026
+   Identidad visual aprobada el 30/12/2026. Se carga al final en todas las páginas.
+   Cuadrícula de 8, letra mínima de 14 px, imagen de lado a lado solo en la portada,
+   vidrio en la barra y botones secundarios, datos en superficie sólida. */
+
+/* Barra de vidrio */
+header.top{position:absolute;top:24px;left:0;right:0;z-index:20;background:none}
+header.top .col{max-width:1168px}
+header.top .col::before,.topbar::before{content:"";position:absolute;z-index:-1;border-radius:24px;background:rgba(24,14,60,.6);-webkit-backdrop-filter:blur(24px) saturate(140%);backdrop-filter:blur(24px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.24),inset 0 0 0 1px rgba(255,255,255,.08),0 16px 32px rgba(0,0,0,.24)}
+header.top .col{position:relative;z-index:1;height:72px;padding-inline:48px 40px;gap:16px}
+header.top .col::before{inset:0 24px}
+.topbar{height:72px;max-width:1168px;padding-inline:48px 40px;gap:16px;border-bottom:0}
+.topbar::before{inset:0 24px}
+.topbar{z-index:4}
+.brand{display:inline-flex;align-items:center;gap:0;font-size:1rem}
+.brand::before{content:"";width:40px;height:40px;margin-right:12px;border-radius:9px;flex:none;background:url(../apple-touch-icon.png) center/cover no-repeat}
+.brand span{color:inherit;margin-left:.28em}
+header.top nav[aria-label="Principal"],.navlinks{gap:0}
+header.top nav[aria-label="Principal"] a,.navlinks a{font-size:1rem;padding:12px;border-radius:12px;color:#e6e1f7}
+header.top nav[aria-label="Principal"] a:hover,.navlinks a:hover{background:rgba(255,255,255,.08);color:#fff}
+.navlinks a[aria-current]{background:rgba(255,255,255,.16);box-shadow:none;font-weight:500}
+.lang{display:inline-flex;align-items:center;justify-content:center;height:48px;min-width:48px;padding:0 12px;border:0;border-radius:12px;font-size:.875rem}
+.lang:hover{background:rgba(255,255,255,.08)}
+.cvlink,.cta-sm.cta-light{display:inline-flex;align-items:center;height:48px;padding:0 24px;border-radius:12px;font-size:1rem}
+.burger{width:48px;height:48px;border:0;border-radius:12px;background:none}
+header.top .menu,.menu{top:80px;left:24px;right:24px;border-radius:24px;padding:8px;background:#1d1450;box-shadow:0 24px 48px rgba(0,0,0,.4)}
+.menu a{padding:12px 16px;border-radius:12px;font-size:1rem}
+@media (max-width:860px){.cvlink,.nav-actions .navcv{display:none}}
+
+/* Portada */
+.hero:not(.phead){padding:168px 0 96px;background:linear-gradient(90deg,#140a2e 0%,#140a2e 14%,rgba(20,10,46,0) 58%),linear-gradient(180deg,rgba(20,10,46,0) 440px,#140a2e 700px),url(../img/plano-inicio.jpg) right 24px/max(1200px,90vw) auto no-repeat,#140a2e}
+.hero::before,.phead::before{display:none}
+.hero:not(.phead) .copy{max-width:600px}
+.hero:not(.phead) h1{font-size:clamp(2.44rem,4.4vw,3.81rem);line-height:1.05;letter-spacing:-.03em}
+.hero:not(.phead) .lede{margin-top:24px;font-size:1.25rem;line-height:32px;color:#f0eefa}
+.who{gap:16px;margin-bottom:32px}.who span{color:#d9d3ec;font-size:1rem}
+.actions,.ctas{gap:16px;margin-top:32px}
+.facts{border-top:0!important;padding-top:0!important;margin-top:64px!important;gap:16px!important;color:#e6e1f7!important}
+.hero:not(.phead) .facts{width:min(1072px,calc(100vw - 48px));display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.hero:not(.phead) .facts li{padding:24px;border-radius:24px;background:rgba(24,14,60,.66);-webkit-backdrop-filter:blur(24px) saturate(140%);backdrop-filter:blur(24px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.24),inset 0 0 0 1px rgba(255,255,255,.08),0 16px 32px rgba(0,0,0,.24);font-size:1rem;line-height:24px}
+.hero:not(.phead) .facts b{display:block;font-size:1.5625rem;line-height:40px;font-weight:800;letter-spacing:-.02em}
+
+/* Encabezado de páginas internas */
+.phead{background:linear-gradient(90deg,rgba(20,10,46,.72) 0%,rgba(20,10,46,.2) 70%),url(../img/plano-interior.jpg) center/cover no-repeat,#140a2e;overflow-x:clip;overflow-y:visible;padding-top:24px}
+.phead .top{padding-block:64px 72px;gap:48px}
+.meta span span{border:0!important;padding:0!important;background:none!important;box-shadow:none!important}
+.phead-in{padding-block:64px 72px}
+.phead .eyebrow,.phead .who,.eyebrow{font-size:1rem}
+.phead .eyebrow{color:#d9d3ec}
+.phead h1{margin:16px 0 24px;font-size:clamp(2.44rem,1.3rem + 3vw,3.81rem);letter-spacing:-.03em}
+.phead .lead{font-size:1.25rem;line-height:32px;color:#f0eefa}
+.pill,.meta>span:not(.msg){font-size:.875rem!important;line-height:24px;padding:4px 16px!important;border:0!important;background:rgba(24,14,60,.6)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);color:#e6e1f7!important}
+
+/* Botones */
+.btn,.cta-lg{min-height:56px;height:auto;padding:0 24px;border-radius:16px;font-size:1rem}
+.btn-line,.cta-ghost,.btn.g{border-color:transparent;background:rgba(24,14,60,.55);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+.btn-line:hover,.cta-ghost:hover,.btn.g:hover{background:rgba(24,14,60,.8);border-color:transparent}
+.chip{min-height:48px;padding:0 16px;font-size:1rem;border-radius:16px}
+
+/* Contenido: 8 en 8, superficies sólidas, sin bordes laterales de color */
+.pov{padding:96px 0;border-bottom:0}.pov-t{border-left:0;padding-left:0}
+.head p{margin-top:16px}.head{margin-bottom:48px}
+.build,.ops,.keys,.card,.cvside .card,.tool,.soon,div.lic,.band,.dl,.aiband,.q div{border-radius:24px}
+.build,.ops,.keys,.card,.tool:not(.live),div.lic,.aiband,.win,.steps li{border-color:transparent}
+.ops{padding:32px}.build .txt{padding:32px}.keys{padding:8px 32px}.keys div{padding:16px 0}.keys dt,.keys dd{font-size:1rem}
+.story{padding:40px 0;gap:8px 48px;grid-template-columns:240px minmax(0,1fr)}
+.big{white-space:normal}.big small{font-size:.875rem;line-height:24px}
+.story .dec{padding:24px;border-radius:16px;border-color:transparent;margin-top:16px}
+.story .hook,.story .ctx,.steps p{font-size:1rem}.steps h4{font-size:.875rem}
+.steps .lesson{border-left:0;padding:24px;border-radius:16px;background:var(--surface);font-style:normal}
+.build li{font-size:.875rem;padding:4px 16px;border-radius:12px}.stage .tag{font-size:.875rem;padding:4px 12px}
+.path .y,.path span.d,.pdfs,.more footer,.quote footer{font-size:1rem}
+.foot{margin-top:96px;padding:72px 0 48px;background:linear-gradient(90deg,rgba(20,10,46,.7),rgba(20,10,46,.2)),url(../img/plano-interior.jpg) center/cover no-repeat,#140a2e}
+.foot .btn-line,.foot .proof{font-size:1rem}.foot .proof{color:#d9d3ec}.foot small{font-size:.875rem;line-height:24px;color:#cfc8e6}
+.foot .links{gap:16px;margin-top:32px}
+section{padding-block:72px 8px}
+section h2+.grid,section h2+.q{margin-top:24px}
+.intro{font-size:1.25rem;line-height:32px;margin-bottom:32px}
+
+/* CV */
+.cvgrid{gap:32px;padding-top:64px}.cvmain section{padding:0 0 48px}
+.st{font-size:1.25rem;line-height:32px;margin-bottom:16px}.st::after{display:none}
+.wins{gap:16px}.win{border-left-width:1px;border-radius:16px;padding:24px;font-size:1rem}
+.aiband{border-left-width:1px;padding:32px!important;margin-bottom:48px}
+.aiband ul,.ach,.certs{font-size:1rem;gap:8px}
+.tools span{font-size:.875rem;padding:4px 12px;border-color:transparent}
+.tl .d,.tl .org,.docfoot,.msg,.sk{font-size:.875rem;line-height:24px}
+.tl h3{font-size:1.25rem;line-height:32px}.tl article{padding-bottom:40px}
+.cvside{gap:24px}.cvside .card{padding:24px}
+.chips{gap:8px}.chips li{font-size:.875rem;line-height:24px;padding:4px 12px;border-color:transparent}
+
+/* Recursos y Tablero */
+main{padding-top:48px}
+main:has(>.hero){padding-top:0}
+.count,.tool p,.soon li b,.more,.lic,.card p,.q small,.steps span{font-size:1rem}
+.tag,.topic,.soon .note,.soon li .d,.langnote,.card .n,.lic code{font-size:.875rem}
+.tools,.feat,.resgrid,.grid,.q{gap:24px}
+.tool{padding:24px}.tool h3,.card h3{font-size:1.25rem;line-height:32px}.thumb{border-radius:16px;border-color:transparent}.tool.live:hover{box-shadow:none}
+.soon{border-style:solid;border-color:transparent;padding:24px}.soon h2{font-size:1.25rem;line-height:32px}.soon li{padding:16px 0}
+.card,.q div{padding:24px}.q div{border-top-width:1px;border-color:transparent}
+.steps{gap:16px}.steps li{padding:24px 24px 24px 80px;border-radius:16px}.steps li::before{left:24px;top:24px;width:40px;height:40px;border-radius:12px}
+.shot,video,.full img{border-radius:24px}.shot{box-shadow:0 24px 48px rgba(0,0,0,.32)}
+div.lic,.dl,.band{padding:32px}.dl{background:#1d1450}
+.lic code{border-color:transparent;border-radius:16px;padding:16px}
+
+/* Pie interno */
+footer .wrap{padding-block:32px;font-size:1rem}footer .legal{font-size:.875rem;line-height:24px}
+.stamp{font-size:.875rem;color:#d9d3ec}
+
+@media (max-width:1100px){.hero:not(.phead){background:linear-gradient(90deg,rgba(20,10,46,.72) 0%,rgba(20,10,46,.2) 70%),url(../img/plano-interior.jpg) center/cover no-repeat,#140a2e}}
+@media (max-width:1000px){.hero:not(.phead) .facts{grid-template-columns:repeat(2,minmax(0,1fr))}header.top nav[aria-label="Principal"] a,.navlinks a{padding:12px 8px}}
+@media (max-width:700px){
+header.top{top:16px}.phead{padding-top:16px}.topbar{height:64px;padding-inline:24px 24px}header.top .col{height:64px;padding-inline:24px 24px;gap:4px}
+header.top .col::before,.topbar::before{inset:0 16px}.brand{font-size:.9375rem}.brand::before{width:32px;height:32px;margin-right:8px;border-radius:8px}
+.nav-actions{gap:0}.lang{min-width:44px;padding:0 8px}header.top .menu,.menu{top:72px;left:16px;right:16px}
+.hero:not(.phead){padding:120px 0 64px}
+.hero:not(.phead) .lede,.phead .lead,.intro{font-size:1.125rem;line-height:28px}
+.hero:not(.phead) .facts{gap:8px!important;margin-top:48px!important}.hero:not(.phead) .facts li{padding:16px}
+.hero:not(.phead) .facts b{font-size:1.25rem;line-height:32px}
+.phead-in{padding-block:48px 56px}.pov{padding:64px 0}section.block{padding-top:72px}
+.story{grid-template-columns:minmax(0,1fr)}.build .txt,.ops,.aiband{padding:24px!important}.keys{padding:8px 24px}
+.steps li{padding:72px 24px 24px}
+}
+@media (max-width:360px){.brand{font-size:.84rem}.brand::before{display:none}}
+@media (prefers-reduced-transparency:reduce){header.top .col::before,.topbar::before,.hero:not(.phead) .facts li,.btn-line,.cta-ghost{background:#1d1450;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media print{.phead,.hero:not(.phead),.foot{background:none;color:#000}.phead h1,.phead .lead,.phead b,.pill,.facts{color:#000!important}}
+header.top .menu{gap:0}header.top .menu a{line-height:24px;min-height:0}

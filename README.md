@@ -16,6 +16,8 @@ Sitio personal de **Carlos Alberto Ruiz Brito**, Senior Delivery Manager: Delive
 ├── cv.html               CV web bilingüe con descargas PDF (noindex)
 ├── 404.html              Página de error con accesos a Inicio, Recursos y CV
 ├── css/sitio.css         Estilos de las páginas internas (mismo diseño editorial del inicio)
+├── css/identidad.css     Identidad visual (30/12/2026): se carga al final en todas las páginas
+├── img/                  Fondos de portada: plano-inicio.jpg y plano-interior.jpg
 ├── js/
 │   ├── idioma.js         Recuerda el idioma entre páginas y lleva a /en/ desde páginas en inglés
 │   ├── nav.js            Menú móvil
